@@ -41,7 +41,7 @@ and obtained its assigned IP address.
 
 we will start by using nmap , Nmap is a very powerful tool for network discovery and enumeration 
 I will use this command : 
-
+```
 nmap -sV 10.129.18.253
 Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-19 11:13 -0500
 Nmap scan report for 10.129.18.253
@@ -53,7 +53,7 @@ Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
 
 Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
 Nmap done: 1 IP address (1 host up) scanned in 13.03 seconds
-
+```
 -----------------------------------------------------------------------------------
 ## 3. Second Step
 ### so we found that telnet is opened we will se telnet help :
@@ -99,8 +99,9 @@ Report bugs to <bug-inetutils@gnu.org>.
 
 -----------------------------------------------------------------------------------
 ##at this time we will try to connect to telnet and we will try default credentials for eg. root , admin , administrator
-
+```
 telnet -l root 10.129.18.253
+```
 Trying 10.129.18.253...
 Connected to 10.129.18.253.
 Escape character is '^]'.
