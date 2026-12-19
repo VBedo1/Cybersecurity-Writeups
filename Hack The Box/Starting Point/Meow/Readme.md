@@ -100,10 +100,11 @@ for any corresponding short options.
 Report bugs to <bug-inetutils@gnu.org>.
 ```
 -----------------------------------------------------------------------------------
-##at this time we will try to connect to telnet and we will try default credentials for eg. root , admin , administrator
+## at this time we will try to connect to telnet and we will try default credentials for eg. root , admin , administrator
 
 ```
 telnet -l root 10.129.18.253
+```
 ```
 Trying 10.129.18.253...
 Connected to 10.129.18.253.
@@ -145,7 +146,7 @@ Last login: Mon Sep  6 15:15:23 UTC 2021 from 10.10.14.18 on pts/0
 root@Meow:~# ls
 flag.txt  snap
 root@Meow:~# cat flag.txt
-
+```
 ## 4. Lessons Learned
 
 Don't Make Telnet opened
