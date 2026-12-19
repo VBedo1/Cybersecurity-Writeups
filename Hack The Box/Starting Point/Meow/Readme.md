@@ -55,8 +55,10 @@ Service detection performed. Please report any incorrect results at https://nmap
 Nmap done: 1 IP address (1 host up) scanned in 13.03 seconds
 ```
 -----------------------------------------------------------------------------------
+
 ## 3. Second Step
 ### so we found that telnet is opened we will se telnet help :
+```
 telnet --help 
 Usage: telnet [OPTION...] [HOST [PORT]]
 Login to remote system HOST (optionally, on service port PORT)
@@ -96,9 +98,10 @@ Mandatory or optional arguments to long options are also mandatory or optional
 for any corresponding short options.
 
 Report bugs to <bug-inetutils@gnu.org>.
-
+```
 -----------------------------------------------------------------------------------
 ##at this time we will try to connect to telnet and we will try default credentials for eg. root , admin , administrator
+
 ```
 telnet -l root 10.129.18.253
 ```
