@@ -37,7 +37,7 @@ local configuration.
 After launching Pwnbox, I started the Meow machine
 and obtained its assigned IP address.
 
-## ُ 3. First Step
+## 3. First Step
 
 we will start by using nmap , Nmap is a very powerful tool for network discovery and enumeration 
 I will use this command : 
