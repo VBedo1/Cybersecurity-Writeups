@@ -52,7 +52,7 @@ running on the target machine.
 ### Command
 
 ```bash
-# Original Nmap command
+nmap -sV 10.129.18.253
 ```
 
 ### Output
@@ -147,20 +147,22 @@ of the Telnet service.
 ### Connection
 
 ```text
-[Original connection transcript]
+telnet -l root 10.129.18.253
+Trying 10.129.18.253...
+Connected to 10.129.18.253.
+Escape character is '^]'.
 ```
 
 ### Output
 
 ```text
-Welcome to Ubuntu 20.04.2 LTS
-(GNU/Linux 5.4.0-77-generic x86_64)
+Welcome to Ubuntu 20.04.2 LTS (GNU/Linux 5.4.0-77-generic x86_64)
 
  * Documentation:  https://help.ubuntu.com
  * Management:     https://landscape.canonical.com
  * Support:        https://ubuntu.com/advantage
 
-System information as of Sat 19 Dec 2026 04:20:14 PM UTC
+  System information as of Sat 19 Dec 2026 04:20:14 PM UTC
 
   System load:           0.0
   Usage of /:            41.7% of 7.75GB
@@ -171,15 +173,21 @@ System information as of Sat 19 Dec 2026 04:20:14 PM UTC
   IPv4 address for eth0: 10.129.18.253
   IPv6 address for eth0: dead:beef::a0de:adff:fecc:e521
 
+ * Super-optimized for small spaces - read how we shrank the memory
+   footprint of MicroK8s to make it the smallest full K8s around.
+
+   https://ubuntu.com/blog/microk8s-memory-optimisation
+
 75 updates can be applied immediately.
 31 of these updates are standard security updates.
+To see these additional updates run: apt list --upgradable
+
 
 The list of available updates is more than a week old.
+To check for new updates run: sudo apt update
+Ubuntu comes with ABSOLUTELY NO WARRANTY, to the extent permitted by
+applicable law.
 
-Ubuntu comes with ABSOLUTELY NO WARRANTY,
-to the extent permitted by applicable law.
-
-Last login: Mon Sep 6 15:15:23 UTC 2021
 ```
 
 The connection was successful, and I noticed that the
@@ -189,9 +197,9 @@ for a password.
 I also located the flag file, completing the machine.
 
 ```text
-[Original terminal output]
-
-Flag: [REDACTED]
+root@Meow:~# ls
+flag.txt  snap
+root@Meow:~# cat flag.txt
 ```
 
 ---
