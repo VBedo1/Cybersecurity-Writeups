@@ -41,6 +41,19 @@ and obtained its assigned IP address.
 
 we will start by using nmap , Nmap is a very powerful tool for network discovery and enumeration 
 I will use this command : 
+```
+nmap -sV 10.129.18.253
+Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-19 11:13 -0500
+Nmap scan report for 10.129.18.253
+Host is up (0.27s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+23/tcp open  telnet  Linux telnetd
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 13.03 seconds
+```
 ```text
 nmap -sV 10.129.18.253
 Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-19 11:13 -0500
